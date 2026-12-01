@@ -128,7 +128,7 @@ The model was evaluated through the Zindi Financial Stress Prediction Challenge.
 
 The competition provided an external benchmark for assessing the predictive solution against submissions from other participants.
 
-[View the competition leaderboard and challenge](https://zindi.world/competitions/financial-stress-prediction-challenge-2026-10-09)
+[View the Zindi Competition Leaderboard](https://zindi.world/competitions/financial-stress-prediction-challenge-2026-10-09/leaderboard)
 
 ## Final Prediction Pipeline
 
@@ -176,7 +176,6 @@ The predictions are intended as decision-support indicators, not standalone fina
 - Evaluated and optimised multiple machine learning algorithms.
 - Achieved a validation ROC-AUC of **0.891016**.
 - Generated predictions for 30,000 unseen records.
-- Achieved position **120 out of 204 participants** in the Zindi competition.
 
 ## Conclusion
 
