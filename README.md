@@ -12,8 +12,6 @@ Using historical financial activity, transaction behaviour, account balances, an
 
 The model was developed and benchmarked through the **Zindi Financial Stress Prediction Challenge (October 2026)**.
 
-**Competition:** [Financial Stress Prediction Challenge – Zindi](https://zindi.world/competitions/financial-stress-prediction-challenge-2026-10-09)
-
 ## Business Problem
 
 Liquidity stress can affect a customer's ability to meet immediate financial obligations. However, changes in financial stability are not always visible through a single transaction or account balance.
@@ -127,8 +125,6 @@ The model was evaluated through the Zindi Financial Stress Prediction Challenge.
 | Leading participant's score | 0.744678223 |
 
 The competition provided an external benchmark for assessing the predictive solution against submissions from other participants.
-
-[View the Zindi Competition Leaderboard](https://zindi.world/competitions/financial-stress-prediction-challenge-2026-10-09/leaderboard)
 
 ## Final Prediction Pipeline
 
